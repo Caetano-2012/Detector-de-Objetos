@@ -78,7 +78,7 @@ Neste projeto foram aplicados:
 
 Você também pode copiar o link da página e seguir os passos 2 ao 4.
 ```bash
-
+  
 ```
 
 
@@ -93,5 +93,5 @@ Você também pode copiar o link da página e seguir os passos 2 ao 4.
 - **Isenção de Garantia:** O software é fornecido "como está", sem garantias de qualquer tipo, explícitas ou implícitas. Os autores não são responsáveis por quaisquer danos decorrentes do uso do software.
 ## Autores
 
-- [@Caetano-2012]()
+- [@Caetano-2012](https://github.com/Caetano-2012)
 
